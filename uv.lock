@@ -262,7 +262,7 @@ requires-dist = [
     { name = "djangorestframework", specifier = ">=3.18.3" },
     { name = "dotenv", specifier = ">=0.9.9" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3.6" },
-    { name = "pymupdf", specifier = ">=2.0" },
+    { name = "pymupdf", specifier = ">=2.3" },
     { name = "pytesseract", specifier = ">=0.3.13" },
 ]
 
@@ -488,7 +488,7 @@ wheels = [
 
 [[package]]
 name = "pymupdf"
-version = "2.0"
+version = "2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "networkx" },
@@ -500,28 +500,37 @@ dependencies = [
     { name = "pyyaml" },
     { name = "tabulate" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b0/23/3575cf6652171bba33fd4b41d34ab92c7ee75bb5e5790f5a2a044b9ba49b/pymupdf-2.0.tar.gz", hash = "sha256:7733136f626fffe98677daa53c906eb45f2eb486a6450dbcfd652cbbd760f1e2", size = 88806289, upload-time = "2026-10-19T09:54:11.782Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/d5/4e1626771ae35ac35e5b26672fbd1e599b7aac6d57697136bc0336bbd61d/pymupdf-2.3.tar.gz", hash = "sha256:607f9569ee023828625fe97fe3e2529a111a9e82841b33f3398acfa742cfca87", size = 89666630, upload-time = "2026-12-18T09:22:52.811Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bf/0d/f72a28bb74af3e6ced3766000381f75eea119d59dbcce376ef3fbc886796/pymupdf-2.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:707594e8de4946445489ca3274943911a505a5cb665adf8751a4edfc4c0fff58", size = 67154024, upload-time = "2026-10-19T09:44:03.762Z" },
-    { url = "https://files.pythonhosted.org/packages/45/4c/79c020bec68b7f70ca7e423fb2969a9dc64a5b5cc7e512bd2281f2ae7719/pymupdf-2.0-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:c9faff6d6ec5882e934a21893917f2c460bbc79f3645318e1f8d726990ab4580", size = 68266297, upload-time = "2026-10-19T09:45:19.236Z" },
-    { url = "https://files.pythonhosted.org/packages/f6/fc/cbdf76a9b9bdacc50e9ef3099cca4c8bb9a369be033abfd0c0097ba4e8ef/pymupdf-2.0-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:f92e8a7ae92c7b1cbffcbe8764166ab1234e0a37b07549f5951e7739241d34f0", size = 68938796, upload-time = "2026-10-19T09:46:30.82Z" },
-    { url = "https://files.pythonhosted.org/packages/31/61/98466052527e1feebbe64f6a63c47933647c3fdea79687a4b69eab7a97a0/pymupdf-2.0-cp311-abi3-win_amd64.whl", hash = "sha256:f59f009b1586d56882739189cd3a4f0240efbfae28ebf268a3763ed9a2006270", size = 62998345, upload-time = "2026-10-19T09:47:34.066Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/40/10f76e4c6696d60c53d2b272471652d3ee7cb81f1a2879fbfdc4e03d62c0/pymupdf-2.3-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:95bab182464023035ad5cefa78b467fa53c296161e928c278645f0badc12bfae", size = 67246685, upload-time = "2026-12-18T09:21:25.59Z" },
+    { url = "https://files.pythonhosted.org/packages/da/c2/d5043cbf6087b151aac329b40223f71bcf897ee6f30d93a58353a80d45f4/pymupdf-2.3-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:5044773c007da38aa8060570145ce93623fcf332fc63cf3dc3484b3d30570d67", size = 68378677, upload-time = "2026-12-18T09:21:30.24Z" },
+    { url = "https://files.pythonhosted.org/packages/24/e7/c3361ddaba40c6608403908a8c722562966af08dbdce85d4fbdde981c21c/pymupdf-2.3-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:2750f14124e11712b714b13a1c51ed6c501901749179587f460149c0ff3f6e22", size = 69048430, upload-time = "2026-12-18T09:21:42.431Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/26/6456d1f90d0099b0ad6b058c0ccc6bc779fd2a1f6c7e0875028b50426554/pymupdf-2.3-cp311-abi3-win_amd64.whl", hash = "sha256:d6c767516bfe00c9b36edbd6f699f8a49638a1504bfeb07b46e248de15513bec", size = 63087546, upload-time = "2026-12-18T09:21:46.838Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/84/b2042facdd791addc8977286bf4dad00e20eefbecbe9d05edf4c8839805e/pymupdf-2.3-cp311-abi3-win_arm64.whl", hash = "sha256:502d97177cac9e5d65c69d0b299c1fe7cbfef56473ff5cf12d27fb10237d5f9f", size = 62999340, upload-time = "2026-12-18T09:21:51.834Z" },
 ]
 
 [[package]]
 name = "pymupdf-layout"
-version = "2.0"
+version = "2.3"
 source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pymupdf" },
+    { name = "pymupdf4llm" },
+]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/4e/d8a1eca5fda53a7a288d4f1e0f8d625344bbc84d5d9d4e5b95c73c8789d2/pymupdf_layout-2.0-py3-none-any.whl", hash = "sha256:03ac486c796839eae5c46e910364ad524fb1e83c7dc34553e8e704939d0236a7", size = 927, upload-time = "2026-10-19T09:47:37.187Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/d9/6145ef1e3c192d3698ef20013bdee244a4bef7bf838a32450b46697e67e4/pymupdf_layout-2.3-py3-none-any.whl", hash = "sha256:224f4a876d68bbec91a560c1dd279ee6fa1364353225c67364cb34a6c2229f7d", size = 1498, upload-time = "2026-12-18T09:21:55.501Z" },
 ]
 
 [[package]]
 name = "pymupdf4llm"
-version = "2.0"
+version = "2.3"
 source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pymupdf" },
+    { name = "pymupdf-layout" },
+]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b1/86/91671857614bbf931c04532c11572c70fa2031862b1332befcd3bcde1f51/pymupdf4llm-2.0-py3-none-any.whl", hash = "sha256:43d4b4a2d0bf8b9b4d7f21a48875ef0016018dbad6677ef6b01ef2b0f6e392dd", size = 904, upload-time = "2026-10-19T09:47:36.281Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/dd/4dd5ebb6a76ebc7041cbc1a64498f834c7f6fe623369202cb56d94bf4213/pymupdf4llm-2.3-py3-none-any.whl", hash = "sha256:aa7d6925e5d0955a6eaaec41c4e8a50248c80fadc9a4ff6a80e16b781f4818e2", size = 1024, upload-time = "2026-12-18T09:21:54.492Z" },
 ]
 
 [[package]]
